@@ -3,6 +3,7 @@ import Home from "./pages/Home";
 import About from "./pages/About";
 import Dashboard from "./pages/Dashboard";
 import Chat from "./pages/Chat";
+import SynthPage from "./pages/Synth";
 
 const navLinkClass = ({ isActive }: { isActive: boolean }) =>
   `mr-4 px-3 py-1 rounded transition-colors ${
@@ -16,9 +17,10 @@ export default function App() {
     <BrowserRouter>
       <nav className="p-4 bg-[#eee]">
         <NavLink to="/" end className={navLinkClass}>Home</NavLink>
-        <NavLink to="/about" className={navLinkClass}>About</NavLink>
+        {/* <NavLink to="/about" className={navLinkClass}>About</NavLink>
         <NavLink to="/dashboard" className={navLinkClass}>Dashboard</NavLink>
-        <NavLink to="/chat" className={navLinkClass}>Chat</NavLink>
+        <NavLink to="/chat" className={navLinkClass}>Chat</NavLink> */}
+        <NavLink to="/synth" className={navLinkClass}>Synth</NavLink>
       </nav>
 
       <Routes>
@@ -26,6 +28,7 @@ export default function App() {
         <Route path="/about" element={<About />} />
         <Route path="/dashboard" element={<Dashboard />} />
         <Route path="/chat" element={<Chat />} />
+        <Route path="/synth" element={<SynthPage />} />
       </Routes>
     </BrowserRouter>
   );
